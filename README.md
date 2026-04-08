@@ -1,5 +1,5 @@
 
-## 🚀 About Me<br><br>- 🔭 I’m currently working on  <br>  **PrintIT – Campus Printing Web & Mobile App**<br><br>- 🤝 I’m looking to collaborate on  <br>  **Web apps, Backend APIs, and School Projects**<br><br>- 🆘 I’m looking for help with  <br>  **System Design, Scaling, and Deployment**<br><br>- 🌱 I’m currently learning  <br>  **Advanced Spring Boot, JWT Security, and Mobile Development (Kotlin)**<br><br>- ⚡ Fun fact  <br>  **I build real-world systems as early as college**
+## 🚀 About Me<br><br>-  I’m currently working on  <br>  **PrintIT – Campus Printing Web & Mobile App**<br><br>-  I’m looking to collaborate on  <br>  **Web apps, Backend APIs, and School Projects**<br><br>-  I’m looking for help with  <br>  **System Design, Scaling, and Deployment**<br><br>-  I’m currently learning  <br>  **Advanced Spring Boot, JWT Security, and Mobile Development (Kotlin)**<br><br>-  Fun fact  <br>  **I build real-world systems as early as college**
 
 
 ## 🌐 Socials:
